@@ -1,0 +1,209 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #0f172a;
+}
+
+/* Arrière-plan dynamique pour faire ressortir le glassmorphism */
+.background-mesh {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.blob {
+    position: absolute;
+    filter: blur(80px);
+    opacity: 0.6;
+}
+
+.blob-1 {
+    top: -10%;
+    left: -10%;
+    width: 350px;
+    height: 350px;
+    background: #ec4899;
+    border-radius: 50%;
+}
+
+.blob-2 {
+    bottom: -10%;
+    right: -10%;
+    width: 400px;
+    height: 400px;
+    background: #8b5cf6;
+    border-radius: 50%;
+}
+
+.blob-3 {
+    top: 40%;
+    left: 30%;
+    width: 300px;
+    height: 300px;
+    background: #3b82f6;
+    border-radius: 50%;
+}
+
+/* Conteneur simulant l'écran mobile */
+.app-container {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    height: 100%;
+    max-height: 850px;
+    margin: auto;
+    background: rgba(15, 23, 42, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+/* Header / Barre de recherche (Glassmorphism) */
+.glass-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 10px 16px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.search-bar input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #fff;
+    font-size: 15px;
+    width: 100%;
+}
+
+.search-bar input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.profile-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.profile-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Contenu central */
+.content-area {
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.content-area h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.content-area p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+}
+
+/* Barre de Navigation (Glassmorphism) */
+.glass-nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 24px;
+    padding: 12px 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    margin-bottom: 10px;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 11px;
+    gap: 4px;
+    transition: all 0.3s ease;
+    flex: 1;
+}
+
+.nav-item i {
+    font-size: 18px;
+}
+
+.nav-item span {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* État actif */
+.nav-item.active {
+    color: #fff;
+}
+
+.nav-item.active i {
+    color: #ec4899;
+    transform: translateY(-2px);
+    text-shadow: 0 0 12px rgba(236, 72, 153, 0.6);
+}
+
+/* Bouton central spécifique */
+.nav-item.center-btn {
+    background: linear-gradient(135deg, #ec4899, #8b5cf6);
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    flex: unset;
+    box-shadow: 0 4px 15px rgba(236, 72, 153, 0.4);
+    transform: translateY(-10px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nav-item.center-btn i {
+    font-size: 20px;
+    color: white;
+}
+
+.nav-item.center-btn:hover {
+    transform: translateY(-14px);
+    box-shadow: 0 6px 20px rgba(236, 72, 153, 0.6);
+}

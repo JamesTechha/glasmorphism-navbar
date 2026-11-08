@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassy Navigation V5 - Modèle 3</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Arrière-plan coloré pour l'effet de verre givré -->
+    <div class="background-mesh">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="app-container">
+        <!-- En-tête -->
+        <header class="glass-header">
+            <h2>Modèle 3</h2>
+            <p>Forme organique & Vague fluide</p>
+        </header>
+
+        <!-- Contenu central -->
+        <main class="content-area">
+            <div class="card">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <span>Navigation avec indicateur fluide</span>
+            </div>
+        </main>
+
+        <!-- Barre de Navigation avec effet de vague organique -->
+        <nav class="glass-nav" id="glassNav">
+            <!-- Indicateur animé qui se déplace sous l'onglet actif -->
+            <div class="nav-indicator" id="navIndicator"></div>
+
+            <a href="#" class="nav-item active" data-index="0">
+                <i class="fa-solid fa-house"></i>
+            </a>
+            <a href="#" class="nav-item" data-index="1">
+                <i class="fa-solid fa-compass"></i>
+            </a>
+            <a href="#" class="nav-item" data-index="2">
+                <i class="fa-solid fa-plus"></i>
+            </a>
+            <a href="#" class="nav-item" data-index="3">
+                <i class="fa-solid fa-heart"></i>
+            </a>
+            <a href="#" class="nav-item" data-index="4">
+                <i class="fa-solid fa-user"></i>
+            </a>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

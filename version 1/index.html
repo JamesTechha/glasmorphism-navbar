@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassy Navigation V5 - Modèle 1</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Import des icônes Lucide / FontAwesome pour le style -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Arrière-plan coloré pour bien voir l'effet de verre givré -->
+    <div class="background-mesh">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Contenu de l'application -->
+    <div class="app-container">
+        <!-- Barre de recherche (Modèle 1) -->
+        <header class="glass-header">
+            <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Rechercher...">
+            </div>
+            <button class="profile-btn">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100" alt="Avatar">
+            </button>
+        </header>
+
+        <!-- Espace central (contenu fictif) -->
+        <main class="content-area">
+            <h1>Modèle 1</h1>
+            <p>Effet de verre givré avec barre de recherche et bouton central.</p>
+        </main>
+
+        <!-- Barre de Navigation Glassmorphism (Modèle 1) -->
+        <nav class="glass-nav">
+            <a href="#" class="nav-item active">
+                <i class="fa-solid fa-house"></i>
+                <span>Home</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-compass"></i>
+                <span>Explore</span>
+            </a>
+            <!-- Bouton central "Create" mis en avant -->
+            <a href="#" class="nav-item center-btn">
+                <i class="fa-solid fa-plus"></i>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-bell"></i>
+                <span>Alerts</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-bookmark"></i>
+                <span>Saved</span>
+            </a>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
